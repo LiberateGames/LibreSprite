@@ -15,6 +15,8 @@
   * [Android details](#android-details)
 * [Installing](#installing)
 
+> **Note for macOS Apple Silicon (M1/M2/M3) users:** See [README_MACOS_SILICON.md](README_MACOS_SILICON.md) for detailed build instructions specific to Apple Silicon Macs.
+
 ## Platforms
 
 You can download installers from the [website](https://libresprite.github.io/).
